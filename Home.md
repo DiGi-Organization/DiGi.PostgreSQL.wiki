@@ -2,6 +2,8 @@
 
 Non-spatial database operations, ORM wrappers, table schema definitions, and unique key generators.
 
+* **Target Framework:** `net10.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
