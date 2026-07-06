@@ -1,5 +1,3 @@
-# DiGi.PostgreSQL Wiki
-
 Non-spatial database operations, ORM wrappers, table schema definitions, and unique key generators.
 
 * **Target Framework:** `net10.0`
